@@ -132,7 +132,6 @@ AEP,"American Electric Power Company, Inc. - Common Stock",NASDAQ
 AER,AerCap Holdings N.V. Ordinary Shares,NYSE
 AERO,"Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)",NYSE
 AERT,"Aeries Technology, Inc. - Class A Ordinary Share",NASDAQ
-AES,The AES Corporation Common Stock,NYSE
 AESI,Atlas Energy Solutions Inc. Common Stock,NYSE
 AESP,Aeon Acquisition I Corp. - Class A Ordinary Shares,NASDAQ
 AESPR,Aeon Acquisition I Corp. - Rights,NASDAQ
@@ -173,6 +172,7 @@ AGPU,Axe Compute Inc. - Common Stock,NASDAQ
 AGRO,Adecoagro S.A. Common Shares,NYSE
 AGRZ,Agroz Inc. - Class A Ordinary Shares,NASDAQ
 AGX,"Argan, Inc. Common Stock",NYSE
+AGXI,"Ace Green Holdings, Inc. - Common stock",NASDAQ
 AGYS,"Agilysys, Inc. - Common Stock",NASDAQ
 AHCO,AdaptHealth Corp.  - Common Stock,NASDAQ
 AHG,Akso Health Group - American Depositary Shares,NASDAQ
@@ -562,6 +562,7 @@ AVTX,"Avalo Therapeutics, Inc. - Common Stock",NASDAQ
 AVX,Avax One Technology Ltd. - Common Shares,NASDAQ
 AVXL,Anavex Life Sciences Corp. - Common Stock,NASDAQ
 AVY,Avery Dennison Corporation Common Stock,NYSE
+AVZO,"Avenzo Therapeutics, Inc. - Common Stock",NASDAQ
 AWF,Alliancebernstein Global High Income Fund,NYSE
 AWI,Armstrong World Industries Inc Common Stock,NYSE
 AWK,"American Water Works Company, Inc. Common Stock",NYSE
@@ -708,6 +709,7 @@ BF.B,Brown Forman Inc Class B Common Stock,NYSE
 BFAM,Bright Horizons Family Solutions Inc. Common Stock,NYSE
 BFC,Bank First Corporation - Common Stock,NASDAQ
 BFH,"Bread Financial Holdings, Inc. Common Stock",NYSE
+BFLR,"BlueFlare, Inc. - Common Stock",NASDAQ
 BFLY,"Butterfly Network, Inc. Class A Common Stock",NYSE
 BFRG,"Bullfrog AI Holdings, Inc. - Common Stock",NASDAQ
 BFRI,Biofrontera Inc. - Common Stock,NASDAQ
@@ -762,8 +764,7 @@ BIO.B,"Bio-Rad Laboratories, Inc. Class B  Common Stock",NYSE
 BIOA,"BioAge Labs, Inc. - Common Stock",NASDAQ
 BIOT,Instinct Bio Technical Company Holdings Inc. - Common stock,NASDAQ
 BIOX,Bioceres Crop Solutions Corp. - Ordinary Shares,NASDAQ
-BIP,Brookfield Infrastructure Partners LP Limited Partnership Units,NYSE
-BIPC,Brookfield Infrastructure Corporation Brookfield Infrastructure Corporation,NYSE
+BIP,Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares,NYSE
 BIRD,"Smartbird, Inc. - Class A Common Stock",NASDAQ
 BIRK,Birkenstock Holding plc Ordinary Shares,NYSE
 BIT,BlackRock Multi-Sector Income Trust Common Shares of Beneficial Interest,NYSE
@@ -776,9 +777,6 @@ BJDX,"Bluejay Diagnostics, Inc. - Common Stock",NASDAQ
 BJRI,"BJ's Restaurants, Inc. - Common Stock",NASDAQ
 BKD,Brookdale Senior Living Inc. Common Stock,NYSE
 BKE,"Buckle, Inc. (The) Common Stock",NYSE
-BKHA,Black Hawk Acquisition Corporation - Class A Ordinary Shares,NASDAQ
-BKHAR,Black Hawk Acquisition Corporation - Rights,NASDAQ
-BKHAU,Black Hawk Acquisition Corporation - Units,NASDAQ
 BKKT,"Bakkt, Inc. Class A Common Stock",NYSE
 BKNG,Booking Holdings Inc. - Common Stock,NASDAQ
 BKR,Baker Hughes Company - Common Stock,NASDAQ
@@ -862,7 +860,6 @@ BORR,Borr Drilling Limited Common Shares,NYSE
 BOSC,B.O.S. Better Online Solutions - Ordinary Shares,NASDAQ
 BOT,"RoboStrategy, Inc. - Common Stock",NASDAQ
 BOTJ,"Bank of the James Financial Group, Inc. - Common Stock",NASDAQ
-BOW,Bowhead Specialty Holdings Inc. Common Stock,NYSE
 BOX,"Box, Inc. Class A Common Stock",NYSE
 BOXL,Boxlight Corporation - Class A Common Stock,NASDAQ
 BP,BP p.l.c. Common Stock,NYSE
@@ -1256,6 +1253,7 @@ CLVT,Clarivate Plc Ordinary Shares,NYSE
 CLW,Clearwater Paper Corporation Common Stock,NYSE
 CLWT,Euro Tech Holdings Company Limited - Ordinary Shares,NASDAQ
 CLX,Clorox Company (The) Common Stock,NYSE
+CLYD,"Clywedog Therapeutics Holdings, Inc. - Common Stock",NASDAQ
 CLYM,"Climb Bio, Inc. - Common Stock",NASDAQ
 CM,Canadian Imperial Bank of Commerce Common Stock,NYSE
 CMBT,CMB.TECH NV Ordinary Shares,NYSE
@@ -1407,7 +1405,6 @@ CRM,"Salesforce, Inc. Common Stock",NYSE
 CRMD,CorMedix Inc. - Common Stock,NASDAQ
 CRML,Critical Metals Corp. - Ordinary Shares,NASDAQ
 CRMN,Skyline Builders Group Holding Limited - Class A Ordinary Shares,NASDAQ
-CRMT,"America's Car-Mart, Inc. - Common Stock",NASDAQ
 CRNC,Cerence Inc. - Common Stock,NASDAQ
 CRNT,Ceragon Networks Ltd. - Ordinary Shares,NASDAQ
 CRON,Cronos Group Inc. - Common Share,NASDAQ
@@ -1508,7 +1505,7 @@ CWEN,"Clearway Energy, Inc. Class C Common Stock",NYSE
 CWH,"Camping World Holdings, Inc. Class A Common Stock",NYSE
 CWK,Cushman & Wakefield Ltd. Common Shares,NYSE
 CWST,"Casella Waste Systems, Inc. - Class A Common Stock",NASDAQ
-CWT,California Water Service Group Common Stock,NYSE
+CWT,Watermark Utilities Common Stock,NYSE
 CX,"Cemex, S.A.B. de C.V. Sponsored ADR",NYSE
 CXAI,CXApp Inc. - Class A Common Stock,NASDAQ
 CXDO,"Crexendo, Inc. - Common Stock",NASDAQ
@@ -1690,7 +1687,6 @@ DSAC,Daedalus Special Acquisition Corp. - Class A Ordinary Shares,NASDAQ
 DSACU,Daedalus Special Acquisition Corp. - Unit,NASDAQ
 DSC,DSC Holdings Ltd. - American Depositary Shares,NASDAQ
 DSGN,"Design Therapeutics, Inc. - Common Stock",NASDAQ
-DSGR,"Distribution Solutions Group, Inc. - Common Stock",NASDAQ
 DSGX,The Descartes Systems Group Inc. - Common Stock,NASDAQ
 DSL,DoubleLine Income Solutions Fund Common Shares of Beneficial Interests,NYSE
 DSM,"BNY Mellon Strategic Municipal Bond Fund, Inc. Common Stock",NYSE
@@ -1718,7 +1714,6 @@ DUKU,Duke Energy Corporation Corporate Units,NYSE
 DUO,Fangdd Network Group Ltd. - Class A Ordinary Shares,NASDAQ
 DUOL,"Duolingo, Inc. - Class A Common Stock",NASDAQ
 DUOT,"Duos Technologies Group, Inc. - Common Stock",NASDAQ
-DV,"DoubleVerify Holdings, Inc. Common Stock",NYSE
 DVA,DaVita Inc. Common Stock,NYSE
 DVN,Devon Energy Corporation Common Stock,NYSE
 DWSN,Dawson Geophysical Company - Common Stock,NASDAQ
@@ -1745,7 +1740,6 @@ EAT,"Brinker International, Inc. Common Stock",NYSE
 EBAY,eBay Inc. - Common Stock,NASDAQ
 EBC,"Eastern Bankshares, Inc. - Common Stock",NASDAQ
 EBF,"Ennis, Inc. Common Stock",NYSE
-EBMT,"Eagle Bancorp Montana, Inc. - Common Stock",NASDAQ
 EBON,Ebang International Holdings Inc. - Class A Ordinary Shares,NASDAQ
 EBS,Emergent BioSolutions Inc. Common Stock,NYSE
 EC,Ecopetrol S.A. American Depositary Shares,NYSE
@@ -1975,6 +1969,7 @@ EVOX,Evolution Global Acquisition Corp - Class A Ordinary Shares,NASDAQ
 EVOXU,Evolution Global Acquisition Corp - Units,NASDAQ
 EVR,Evercore Inc. Class A Common Stock,NYSE
 EVRG,"Evergy, Inc. - Common Stock",NASDAQ
+EVRL,Everli Global Holdings - Class A Common Stock,NASDAQ
 EVT,Eaton Vance Tax Advantaged Dividend Income Fund Common Shares of Beneficial Interest,NYSE
 EVTC,"Evertec, Inc. Common Stock",NYSE
 EVTL,Vertical Aerospace Ltd. Ordinary Shares,NYSE
@@ -2164,7 +2159,6 @@ FND,"Floor & Decor Holdings, Inc. Common Stock",NYSE
 FNF,"Fidelity National Financial, Inc. Common Stock",NYSE
 FNGD,"MicroSectors FANG  Index -3X Inverse Leveraged ETNs due January 8, 2038",NYSE ARCA
 FNGO,"MicroSectors FANG  Index 2X Leveraged ETNs due January 8, 2038",NYSE ARCA
-FNGR,"FingerMotion, Inc. - common stock",NASDAQ
 FNKO,"Funko, Inc. - Class A Common Stock",NASDAQ
 FNLC,"First Bancorp, Inc (ME) - Common Stock",NASDAQ
 FNRN,First Northern Community Bancorp - Common stock,NASDAQ
@@ -2344,7 +2338,7 @@ GERN,Geron Corporation - Common Stock,NASDAQ
 GEV,GE Vernova Inc. Common Stock,NYSE
 GEVO,"Gevo, Inc. - Common Stock",NASDAQ
 GF,"New Germany Fund, Inc. (The) Common Stock",NYSE
-GFAI,"Guardforce AI Co., Limited - Ordinary Shares",NASDAQ
+GFAI,"Guardforce AI Co., Limited - Class A Ordinary Shares",NASDAQ
 GFF,Griffon Corporation Common Stock,NYSE
 GFI,Gold Fields Limited American Depositary Shares,NYSE
 GFL,"GFL Environmental Inc. Subordinate voting shares, no par value",NYSE
@@ -2483,7 +2477,7 @@ GRBK,"Green Brick Partners, Inc. Common Stock",NYSE
 GRC,Gorman-Rupp Company (The) Common Stock,NYSE
 GRCE,"Grace Therapeutics, Inc. - Common Stock",NASDAQ
 GRDN,"Guardian Pharmacy Services, Inc. Class A Common Stock",NYSE
-GRDX,GridAI Technologies Corp.  - Common Stock,NASDAQ
+GRDX,GridAI Power Corp. - Common Stock,NASDAQ
 GRF,"Eagle Capital Growth Fund, Inc. Common Stock",AMEX
 GRFS,"Grifols, S.A. - American Depositary Shares",NASDAQ
 GRI,"GRI Bio, Inc. - Common Stock",NASDAQ
@@ -2601,7 +2595,6 @@ HCM,HUTCHMED (China) Limited - American Depositary Shares,NASDAQ
 HCMA,HCM III Acquisition Corp. - Class A Ordinary Share,NASDAQ
 HCMAU,HCM III Acquisition Corp. - Units,NASDAQ
 HCSG,"Healthcare Services Group, Inc. - Common Stock",NASDAQ
-HCTI,"Healthcare Triangle, Inc. - Common Stock",NASDAQ
 HCWB,HCW Biologics Inc. - Common Stock,NASDAQ
 HD,"Home Depot, Inc. (The) Common Stock",NYSE
 HDB,HDFC Bank Limited Common Stock,NYSE
@@ -2723,6 +2716,7 @@ HTHT,H World Group Limited - American Depositary Shares,NASDAQ
 HTLD,"Heartland Express, Inc. - Common Stock",NASDAQ
 HTLM,HomesToLife Ltd - Ordinary Shares,NASDAQ
 HTO,H2O America  - Common Stock,NASDAQ
+HTOEU,H2O America  - Equity Units,NASDAQ
 HTOO,Fusion Fuel Green PLC - Ordinary Shares,NASDAQ
 HTT,"High Templar Tech Limited American depositary shares, each representing one Class A ordinary share",NYSE
 HTZ,"Hertz Global Holdings, Inc - Common Stock",NASDAQ
@@ -2764,7 +2758,6 @@ HYPD,"Hyperion DeFi, Inc. - Common Stock",NASDAQ
 HYPR,"Hyperfine, Inc.  - Class A Common Stock",NASDAQ
 HYT,"Blackrock Corporate High Yield Fund, Inc. Common Stock",NYSE
 HZN,Bright Horizon Energy Corporation Common Stock,NYSE
-HZO,"MarineMax, Inc.  (FL) Common Stock",NYSE
 IA,"Innovative Solutions and Support, Inc. - Common Stock",NASDAQ
 IACO,Idea Acquisition Corp. - Class A Ordinary Shares,NASDAQ
 IACOU,Idea Acquisition Corp. - Units,NASDAQ
@@ -2937,8 +2930,6 @@ IOVA,"Iovance Biotherapeutics, Inc. - Common Stock",NASDAQ
 IP,International Paper Company Common Stock,NYSE
 IPAR,"Interparfums, Inc. - Common Stock",NASDAQ
 IPDN,"Professional Diversity Network, Inc. - Common Stock",NASDAQ
-IPFX,Inflection Point Acquisition Corp. VI - Class A Ordinary Shares,NASDAQ
-IPFXU,Inflection Point Acquisition Corp. VI - Units,NASDAQ
 IPGP,IPG Photonics Corporation - Common Stock,NASDAQ
 IPHA,Innate Pharma S.A. - American Depositary Shares,NASDAQ
 IPHX,Inflection Point Acquisition Corp. VIII - Class A Ordinary Shares,NASDAQ
@@ -3455,8 +3446,6 @@ MA,Mastercard Incorporated Common Stock,NYSE
 MAA,"Mid-America Apartment Communities, Inc. Common Stock",NYSE
 MAAS,Maase Inc. - Class A Ordinary Shares,NASDAQ
 MAC,Macerich Company (The) Common Stock,NYSE
-MACI,Melar Acquisition Corp. I - Class A Ordinary Shares,NASDAQ
-MACIU,Melar Acquisition Corp. I - Unit,NASDAQ
 MAGH,Magnitude International Ltd - Ordinary Shares,NASDAQ
 MAGN,Magnera Corporation Common Stock,NYSE
 MAIA,"MAIA Biotechnology, Inc. Common Stock",AMEX
@@ -3843,7 +3832,7 @@ NBTB,NBT Bancorp Inc. - Common Stock,NASDAQ
 NBTX,Nanobiotix S.A. - ADSs,NASDAQ
 NBXG,Neuberger Next Generation Connectivity Fund Inc. Common Stock,NYSE
 NC,"NACCO Industries, Inc. Common Stock",NYSE
-NCA,Nuveen California Municipal Value Fund,NYSE
+NCA,Nuveen California Municipal Income Fund Common Stock,NYSE
 NCDL,Nuveen Churchill Direct Lending Corp. Common Stock,NYSE
 NCEL,NewcelX Ltd. - Ordinary Shares,NASDAQ
 NCEW,New Century Logistics (BVI) Limited - Ordinary Shares,NASDAQ
@@ -3898,7 +3887,6 @@ NFG,National Fuel Gas Company Common Stock,NYSE
 NFGC,New Found Gold Corp Common Shares,AMEX
 NFJ,"Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Beneficial Interest",NYSE
 NFLX,"Netflix, Inc. - Common Stock",NASDAQ
-NG,Novagold Resources Inc.,AMEX
 NGEN,NervGen Pharma Corp. - Common stock,NASDAQ
 NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",NYSE
 NGL,NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests,NYSE
@@ -3936,6 +3924,7 @@ NKTX,"Nkarta, Inc. - Common Stock",NASDAQ
 NKX,Nuveen California AMT-Free Quality Municipal Income Fund,NYSE
 NL,"NLI Holdings, Inc. Common Stock",NYSE
 NLOP,Net Lease Office Properties Common Shares of Beneficial Interest,NYSE
+NLST,"Netlist, Inc. - Common Stock",NASDAQ
 NLY,Annaly Capital Management Inc. Common Stock,NYSE
 NLY-F,Annaly Capital Management Inc 6.95% Series F,NYSE
 NMAD,"Nomad Power Solutions, Inc. - Common Stock",NASDAQ
@@ -3958,7 +3947,6 @@ NMS,Nuveen Minnesota Quality Municipal Income Fund,NYSE
 NMT,Nuveen Massachusetts Quality Municipal Income Fund Common Stock,NYSE
 NMTC,NeuroOne Medical Technologies Corporation - Common Stock,NASDAQ
 NMZ,"Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par value, per share",NYSE
-NMZ.R,"Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",NYSE
 NN,NextNav Inc. - Common stock,NASDAQ
 NNBR,"NN, Inc. - Common Stock",NASDAQ
 NNDM,Nano Dimension Ltd. - American Depositary Shares,NASDAQ
@@ -3968,7 +3956,7 @@ NNN,"NNN REIT, Inc. Common Stock",NYSE
 NNNN,Anbio Biotechnology - Class A Ordinary Shares,NASDAQ
 NNOX,NANO-X IMAGING LTD - Ordinary Shares,NASDAQ
 NNVC,"NanoViricides, Inc. Common Stock",AMEX
-NNY,Nuveen New York Municipal Value Fund Common Stock,NYSE
+NNY,Nuveen New York Municipal Income Fund Common Stock,NYSE
 NOA,North American Construction Group Ltd. Common Shares (no par),NYSE
 NOAH,Noah Holdings Limited American Depositary Shares,NYSE
 NOC,Northrop Grumman Corporation Common Stock,NYSE
@@ -4119,6 +4107,7 @@ OBAWU,Oxley Bridge Acquisition Limited - Unit,NASDAQ
 OBDC,Blue Owl Capital Corporation Common Stock,NYSE
 OBE,Obsidian Energy Ltd. Common Shares,AMEX
 OBIO,"Orchestra BioMed Holdings, Inc. - Ordinary Shares",NASDAQ
+OBMT,"Opportunity Bancorp, Inc. - Common Stock",NASDAQ
 OBT,"Orange County Bancorp, Inc. - Common Stock",NASDAQ
 OBX,"Obsidian Therapeutics, Inc. - Common Stock",NASDAQ
 OC,Owens Corning Inc Common Stock New,NYSE
@@ -4214,7 +4203,7 @@ OPCH,"Option Care Health, Inc. - Common Stock",NASDAQ
 OPEN,Opendoor Technologies Inc  - Common Stock,NASDAQ
 OPFI,OppFi Inc. Class A Common Stock,NYSE
 OPHC,"OptimumBank Holdings, Inc. Common Stock",AMEX
-OPHI,CollPlant Biotechnologies Ltd. - Ordinary Shares,NASDAQ
+OPHI,OptiPhi Computing Ltd. - Ordinary Shares,NASDAQ
 OPI,Office Properties Income Trust - Common shares of beneficial interest,NASDAQ
 OPK,"Opko Health, Inc. - Common Stock",NASDAQ
 OPLN,"OPENLANE, Inc. Common Stock",NYSE
@@ -4317,7 +4306,6 @@ PAR,PAR Technology Corporation Common Stock,NYSE
 PARA,"Parabolic Technologies, Inc. - Class A Common Stock",NASDAQ
 PARK,"Park Dental Partners, Inc. - Common Stock",NASDAQ
 PARR,"Par Pacific Holdings, Inc.  Common Stock",NYSE
-PASG,"Passage Bio, Inc. - Common Stock",NASDAQ
 PASW,"Ping An Biomedical Co., Ltd. - Class A Ordinary Shares",NASDAQ
 PATH,"UiPath, Inc. Class A Common Stock",NYSE
 PATK,"Patrick Industries, Inc. - Common Stock",NASDAQ
@@ -4342,11 +4330,9 @@ PBFS,"Pioneer Bancorp, Inc. - Common Stock",NASDAQ
 PBH,Prestige Consumer Healthcare Inc. Common Stock,NYSE
 PBHC,"Pathfinder Bancorp, Inc. - Common Stock",NASDAQ
 PBI,Pitney Bowes Inc. Common Stock,NYSE
-PBK,PowerBank Corporation - Common Stock,NASDAQ
 PBLS,"Parabilis Medicines, Inc. - Common Stock",NASDAQ
 PBM,Psyence Biomedical Ltd. - Common Shares,NASDAQ
 PBR,Petroleo Brasileiro S.A. Petrobras ADS,NYSE
-PBT,Permian Basin Royalty Trust Common Stock,NYSE
 PBYI,Puma Biotechnology Inc - Common Stock,NASDAQ
 PC,Premium Catering (Holdings) Limited - Ordinary Shares,NASDAQ
 PCAP,ProCap Acquisition Corp - Class A Ordinary Shares,NASDAQ
@@ -4534,6 +4520,7 @@ POOL,Pool Corporation - Common Stock,NASDAQ
 POR,Portland General Electric Co Common Stock,NYSE
 PORT,Southport Acquisition Corp. II Class A Ordinary Shares,NYSE
 POST,"Post Holdings, Inc. Common Stock",NYSE
+POWB,PowerBank Corporation - Common Stock,NASDAQ
 POWI,"Power Integrations, Inc. - Common Stock",NASDAQ
 POWL,"Powell Industries, Inc. - Common Stock",NASDAQ
 POWW,Outdoor Holding Company - Common Stock,NASDAQ
@@ -4595,7 +4582,6 @@ PSIG,PS International Group Ltd. - Ordinary Shares,NASDAQ
 PSIX,"Power Solutions International, Inc. - Common Stock",NASDAQ
 PSMT,"PriceSmart, Inc. - Common Stock",NASDAQ
 PSN,Parsons Corporation Common Stock,NYSE
-PSNL,"Personalis, Inc. - Common Stock",NASDAQ
 PSNY,Polestar Automotive Holding UK Limited - Class A ADS,NASDAQ
 PSNYW,Polestar Automotive Holding UK Limited - Class C-1 ADS (ADW),NASDAQ
 PSO,"Pearson, Plc Common Stock",NYSE
@@ -4671,6 +4657,7 @@ QSEA,Quartzsea Acquisition Corporation - Ordinary Shares,NASDAQ
 QSEAR,Quartzsea Acquisition Corporation - Rights,NASDAQ
 QSEAU,Quartzsea Acquisition Corporation - Units,NASDAQ
 QSI,Quantum-Si Incorporated - Class A Common Stock,NASDAQ
+QSPC,"Quantum Space, Inc. Class A-1 Common Stock",NYSE
 QSR,Restaurant Brands International Inc. Common Shares,NYSE
 QTEX,QTREX Quantum Ltd. - Ordinary Shares,NASDAQ
 QTI,"QT Imaging Holdings, Inc. - Common Stock",NASDAQ
@@ -4695,6 +4682,7 @@ RAC,Rithm Acquisition Corp. Class A Ordinary Shares,NYSE
 RACC,Research Alliance Corporation III - Class A Ordinary Shares,NASDAQ
 RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ
 RACE,Ferrari N.V. Common Shares,NYSE
+RACV,Research Alliance Corporation V - Ordinary Shares,NASDAQ
 RADX,Radiopharm Theranostics Limited - American Depositary Shares,NASDAQ
 RAIL,"Freightcar America, Inc. - Common Stock",NASDAQ
 RAIN,"Rain Enhancement Technologies Holdco, Inc. - Class A Common Stock",NASDAQ
@@ -4832,7 +4820,6 @@ RLJ,RLJ Lodging Trust Common Shares of Beneficial Interest $0.01 par value,NYSE
 RLMD,"Relmada Therapeutics, Inc. - Common Stock",NASDAQ
 RLTY,Cohen & Steers Real Estate Opportunities and Income Fund Common Shares of Beneficial Interest,NYSE
 RLX,"RLX Technology Inc. American Depositary Shares, each representing the right to receive one (1) Class A ordinary share",NYSE
-RLYB,Rallybio Corporation - Common Stock,NASDAQ
 RM,Regional Management Corp. Common Stock,NYSE
 RMBI,"Richmond Mutual Bancorporation, Inc. - Common Stock",NASDAQ
 RMBS,"Rambus, Inc. - Common Stock",NASDAQ
@@ -4849,6 +4836,7 @@ RMR,The RMR Group Inc. - Class A Common Stock,NASDAQ
 RMSG,Real Messenger Corporation - Ordinary Shares,NASDAQ
 RMT,"Royce Micro-Cap Trust, Inc. Common Stock",NYSE
 RMTI,"Rockwell Medical, Inc. - Common Stock",NASDAQ
+RMTX,"Remix Therapeutics, Inc. - Common Stock",NASDAQ
 RNA,"Atrium Therapeutics, Inc. - Common Stock",NASDAQ
 RNAC,"Cartesian Therapeutics, Inc. - Common Stock",NASDAQ
 RNAQ,Rainier Acquisition Corporation - Class A Ordinary Shares,NASDAQ
@@ -4952,7 +4940,6 @@ SACH,Sachem Capital Corp. Common Shares,AMEX
 SAEN,Genenta Science S.p.A. - American Depositary Shares,NASDAQ
 SAFE,Safehold Inc. New Common Stock,NYSE
 SAFT,"Safety Insurance Group, Inc. - Common Stock",NASDAQ
-SAFX,"XCF Global, Inc. - Class A Common Stock",NASDAQ
 SAGT,SAGTEC GLOBAL LIMITED - Class A Ordinary shares,NASDAQ
 SAGU,Shreya Acquisition Group Class A Ordinary Shares,NYSE
 SAGU.R,"Shreya Acquisition Group Rights, each entitling the holder to receive one-fourth of one Class A Ordinary Share",NYSE
@@ -5075,7 +5062,7 @@ SGHC,Super Group (SGHC) Limited Ordinary Shares,NYSE
 SGHT,"Sight Sciences, Inc. - Common Stock",NASDAQ
 SGI,Somnigroup International Inc. Common Stock,NYSE
 SGLD,Scorpio Gold Corporation - Common Stock,NASDAQ
-SGLY,Singularity Future Technology Ltd. - Common Stock,NASDAQ
+SGLY,Compower Ltd. - Common Stock,NASDAQ
 SGML,Sigma Lithium Corporation - common shares,NASDAQ
 SGMT,Sagimet Biosciences Inc. - Series A Common Stock,NASDAQ
 SGP,"SpyGlass Pharma, Inc. - Common Stock",NASDAQ
@@ -5315,7 +5302,6 @@ SSMR,Sunshine Silver Mining & Refining Company Common Stock,NYSE
 SSNC,"SS&C Technologies Holdings, Inc. - Common Stock",NASDAQ
 SSP,E.W. Scripps Company (The) - Class A Common Stock,NASDAQ
 SSRM,SSR Mining Inc. - Common Stock,NASDAQ
-SST,"System1, Inc. Class A Common Stock",NYSE
 SSTK,"Shutterstock, Inc. Common Stock",NYSE
 SSYS,"Stratasys, Ltd. - Common Stock",NASDAQ
 ST,Sensata Technologies Holding plc Ordinary Shares,NYSE
@@ -5842,7 +5828,6 @@ V,Visa Inc.,NYSE
 VABK,Virginia National Bankshares Corporation - Common Stock,NASDAQ
 VAC,Marriott Vacations Worldwide Corporation Common Stock,NYSE
 VAI,Valor Energy Incorporated - Common Stock,NASDAQ
-VAL,Valaris Limited Common Shares,NYSE
 VALE,VALE S.A.  American Depositary Shares Each Representing one common share,NYSE
 VALN,Valneva SE - American Depositary Shares,NASDAQ
 VALU,"Value Line, Inc. - Common Stock",NASDAQ
@@ -5873,6 +5858,7 @@ VERA,"Vera Therapeutics, Inc. - Class A Common Stock",NASDAQ
 VERI,"Veritone, Inc. - Common Stock",NASDAQ
 VERU,Veru Inc. - Common Stock,NASDAQ
 VERX,"Vertex, Inc. - Class A Common Stock",NASDAQ
+VESI,"Vesicor Therapeutics Holdings, Inc. - Class A Ordinary Shares",NASDAQ
 VET,Vermilion Energy Inc. Common (Canada),NYSE
 VFC,V.F. Corporation Common Stock,NYSE
 VFF,"Village Farms International, Inc. - Common Shares",NASDAQ
@@ -5987,7 +5973,6 @@ VTS,"Vitesse Energy, Inc. Common Stock",NYSE
 VTSI,"VirTra, Inc. - Common Stock",NASDAQ
 VTVT,vTv Therapeutics Inc. - Class A Common Stock,NASDAQ
 VUZI,Vuzix Corporation  - Common Stock,NASDAQ
-VVOS,"Vivos Therapeutics, Inc. - Common Stock",NASDAQ
 VVR,Invesco Senior Income Trust Common Stock (DE),NYSE
 VVV,Valvoline Inc. Common Stock,NYSE
 VVVV,vVARDIS Holding AG Class A Ordinary Shares,NYSE
