@@ -1,13 +1,13 @@
 {
-  "price_asof": "2026-12-15",
-  "generated_at_utc": "2026-12-21T06:24:32.061Z",
+  "price_asof": "2026-12-21",
+  "generated_at_utc": "2026-12-22T04:26:02.651Z",
   "method": "Approved 12 weekly rank mean minus population SD; 90-day verified positive 13D/G events. Price date and latest disclosures differ. Financial percentiles use available base-universe inputs. Missing inputs stay bounded.",
   "base_count": 0,
   "base_f_complete": 0,
   "base_operating_income_complete": 0,
   "counts": {
-    "pending": 6074,
-    "fail": 195
+    "pending": 6069,
+    "fail": 196
   },
   "comp_complete": 0,
   "both_complete": 0,
