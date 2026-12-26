@@ -196,7 +196,7 @@ AIIO,Robo.ai Inc. - Class B Ordinary Shares,NASDAQ
 AIIR,Air Global PLC - Ordinary shares,NASDAQ
 AIM,AIM ImmunoTech Inc. Common Stock,AMEX
 AIMD,"Ainos, Inc. - Common Stock",NASDAQ
-AIN,Albany International Corporation Common Stock,NYSE
+AIN,"Albany Innovative Materials, Inc. Class A Common Stock",NYSE
 AIO,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest,NYSE
 AIOK,AI OKTO CORP. - Common Stock,NASDAQ
 AIOS,AIOS Tech Inc. - Class A Common Shares,NASDAQ
@@ -648,8 +648,6 @@ BCAT,BlackRock Capital Allocation Term Trust Common Shares of Beneficial Interes
 BCAX,Bicara Therapeutics Inc. - Common Stock,NASDAQ
 BCBP,"BCB Bancorp, Inc. (NJ) - Common Stock",NASDAQ
 BCC,"Boise Cascade, L.L.C. Common Stock",NYSE
-BCCQ,Bleichroeder Acquisition Corp. III - Class A Ordinary Shares,NASDAQ
-BCCQU,Bleichroeder Acquisition Corp. III - Units,NASDAQ
 BCDA,"BioCardia, Inc. - Common Stock",NASDAQ
 BCE,"BCE, Inc. Common Stock",NYSE
 BCG,"Binah Capital Group, Inc. - Common Stock",NASDAQ
@@ -692,8 +690,7 @@ BELFA,Bel Fuse Inc. - Class A Common Stock,NASDAQ
 BELFB,Bel Fuse Inc. - Class B Common Stock,NASDAQ
 BEN,"Franklin Templeton, Inc. Common Stock",NYSE
 BENF,Beneficient - Class A Common Stock,NASDAQ
-BEP,Brookfield Renewable Partners L.P. Limited Partnership Units,NYSE
-BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,NYSE
+BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,NYSE
 BESS,Bimergen Energy Corporation Common Stock,AMEX
 BETA,"Beta Technologies, Inc. Class A Common Stock",NYSE
 BETR,Better Home & Finance Holding Company - Class A Common Stock,NASDAQ
@@ -863,7 +860,6 @@ BPRE,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest,NYSE
 BPRN,"Princeton Bancorp, Inc. - Common Stock",NASDAQ
 BQ,Boqii Holding Limited Class A Ordinary Shares,AMEX
 BR,"Broadridge Financial Solutions, Inc. Common Stock",NYSE
-BRAG,Bragg Gaming Group Inc. - Common Shares,NASDAQ
 BRAI,Braiin Limited - Common Stock,NASDAQ
 BRBI,BRBI BR Partners S.A. - ADSs,NASDAQ
 BRBR,"BellRing Brands, Inc. Common Stock",NYSE
@@ -987,7 +983,6 @@ C,"Citigroup, Inc. Common Stock",NYSE
 CAAP,Corporacion America Airports SA Common Shares,NYSE
 CAAS,"China Automotive Systems, Inc. - Ordinary Share",NASDAQ
 CABA,"Cabaletta Bio, Inc. - Common Stock",NASDAQ
-CABO,"Cable One, Inc. Common Stock",NYSE
 CABR,"Caring Brands, Inc. - Common Stock",NASDAQ
 CAC,Camden National Corporation - Common Stock,NASDAQ
 CACC,Credit Acceptance Corporation - Common Stock,NASDAQ
@@ -1419,7 +1414,6 @@ CSL,Carlisle Companies Incorporated Common Stock,NYSE
 CSPI,CSP Inc. - Common Stock,NASDAQ
 CSQR,"Csquare, Inc. Common Stock",NYSE
 CSR,D/B/A Centerspace Common Stock,NYSE
-CSTE,Caesarstone Ltd. - Ordinary Shares,NASDAQ
 CSTL,"Castle Biosciences, Inc. - Common stock",NASDAQ
 CSTM,Constellium SE Ordinary Shares (France),NYSE
 CSV,"Carriage Services, Inc. Common Stock",NYSE
@@ -2934,6 +2928,8 @@ IPVVU,"InterPrivate Investment Partners V, Inc. - Units",NASDAQ
 IPW,iPower Inc. - Common Stock,NASDAQ
 IPWR,Ideal Power Inc. - Common Stock,NASDAQ
 IPX,IperionX Limited - American Depositary Share,NASDAQ
+IPXX,Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares,NASDAQ
+IPXXU,Inflection Point Mach X Bleichroeder Corp - Units,NASDAQ
 IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ
 IQI,Invesco Quality Municipal Income Trust Common Stock,NYSE
 IQMX,IQM Quantum Computers Oyj - American Depositary Shares,NASDAQ
@@ -3398,7 +3394,6 @@ LUXE,"LuxExperience B.V. American Depositary Shares, each representing one Ordin
 LVLU,"Lulu's Fashion Lounge Holdings, Inc. - Common Stock",NASDAQ
 LVO,"LiveOne, Inc. - Common Stock",NASDAQ
 LVS,Las Vegas Sands Corp. Common Stock,NYSE
-LVWR,"LiveWire Group, Inc. Common Stock",NYSE
 LW,"Lamb Weston Holdings, Inc. Common Stock",NYSE
 LWAC,LightWave Acquisition Corp. - Class A Ordinary Shares,NASDAQ
 LWACU,LightWave Acquisition Corp. - Units,NASDAQ
@@ -4085,6 +4080,7 @@ O,Realty Income Corporation Common Stock,NYSE
 OABI,"OmniAb, Inc. - Common Stock",NASDAQ
 OACC,Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share,NASDAQ
 OACCU,Oaktree Acquisition Corp. III Life Sciences - Unit,NASDAQ
+OAKH,Oak Hill Bio Inc. - Common Stock,NASDAQ
 OBA,Oxley Bridge Acquisition Limited - Class A Ordinary Shares,NASDAQ
 OBAI,"Our Bond, Inc. - Common Stock",NASDAQ
 OBAWU,Oxley Bridge Acquisition Limited - Unit,NASDAQ
@@ -4403,7 +4399,7 @@ PHIN,PHINIA Inc. Common Stock,NYSE
 PHIO,Phio Pharmaceuticals Corp. - Common Stock,NASDAQ
 PHK,Pimco High Income Fund,NYSE
 PHM,"PulteGroup, Inc. Common Stock",NYSE
-PHOE,Phoenix Asia Holdings Limited - Ordinary Shares,NASDAQ
+PHOE,Phoenix Asia Holdings Limited - Class A Ordinary Shares,NASDAQ
 PHOS,First Phosphate Corp. - American Depositary Shares,NASDAQ
 PHR,"Phreesia, Inc. Common Stock",NYSE
 PHUN,"Phunware, Inc. - Common Stock",NASDAQ
@@ -4662,7 +4658,6 @@ QXO,"QXO, Inc. Common Stock",NYSE
 R,"Ryder System, Inc. Common Stock",NYSE
 RA,Brookfield Real Assets Income Fund Inc. Common Stock,NYSE
 RAC,Rithm Acquisition Corp. Class A Ordinary Shares,NYSE
-RACC,Research Alliance Corporation III - Class A Ordinary Shares,NASDAQ
 RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ
 RACE,Ferrari N.V. Common Shares,NYSE
 RACV,Research Alliance Corporation V - Ordinary Shares,NASDAQ
@@ -5082,7 +5077,7 @@ SIGA,SIGA Technologies Inc. - Common Stock,NASDAQ
 SIGI,"Selective Insurance Group, Inc. - Common Stock",NASDAQ
 SII,Sprott Inc. Common Shares,NYSE
 SILC,Silicom Ltd - Ordinary Shares,NASDAQ
-SILO,"Silo Pharma, Inc. - Common Stock",NASDAQ
+SILO,"Silo Innovations, Inc. - Common Stock",NASDAQ
 SIM,"Grupo Simec, S.A.B. de C.V. American Depositary Shares",AMEX
 SIMA,SIM Acquisition Corp. I - Class A Ordinary Shares,NASDAQ
 SIMAU,SIM Acquisition Corp. I - Unit,NASDAQ
